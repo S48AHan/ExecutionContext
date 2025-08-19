@@ -1,2 +1,2 @@
 # ExecutionContext
-This is a learning tutorial of Execution Context in JS
+This is a learning tutorial of Execution Context in JavaScript
